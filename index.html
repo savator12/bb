@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine?</title>
+    <meta name="description" content="A special question for a special person.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Outfit:wght@400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="image-container">
+                <img src="assets/placeholder.png" alt="Us" id="proposal-image">
+            </div>
+            <h1 class="question">Will you be my Valentine?</h1>
+
+            <div class="buttons-container">
+                <button id="yes-btn" class="btn btn-yes">Yes, I will!</button>
+                <button id="no-btn" class="btn btn-no">No</button>
+            </div>
+
+            <p class="shy-text">("no" seems a bit shy...)</p>
+        </div>
+    </div>
+
+    <!-- Celebration/Success overlay -->
+    <div id="celebration" class="celebration hidden">
+        <img src="assets/celebration.jpg" alt="Happy couple" class="celebration-img">
+        <h1>Yay! ❤️</h1>
+        <p>እሺ እንደምትዪኝ አውቅ ነበር !</p>
+        <p>love u bb .... ur boo</p>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
